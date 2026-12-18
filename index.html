@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>メモ帳 公式サポート｜シンプルメモ帳アプリ</title>
+<meta name="description" content="Android版メモ帳の公式サポート。機種変更時のバックアップ、ごみ箱からの復元、音声入力、画像の添付方法とお問い合わせ先をご案内します。">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<header><nav><a class="logo" href="#top"><img src="icon.png" width="48" height="48" alt="">メモ帳</a><a href="#guide">使い方</a><a href="#faq">よくある質問</a><a href="#contact">お問い合わせ</a></nav></header>
+<main>
+<section class="hero">
+<div><b>ANDROID　 /　公式サポート</b>
+<h1>メモ帳の使い方</h1>
+<p>文字や声でさっと書き留め、写真も一緒に残せる<br class="wide">Android向けのシンプルなメモ帳です。</p>
+<a class="primary" href="https://play.google.com/store/apps/details?id=takumi51.github.io.android.memo&amp;hl=ja">Google Play で見る　↗</a></div>
+<a class="phone" href="list.png"><img src="list.png" width="1080" height="1920" alt="メモ一覧の画面例を拡大。右上に設定、右下にマイクと＋があります"></a>
+</section>
+<div class="links"><a href="#transfer">機種変更で引き継ぐ</a><a href="#trash">削除したメモを戻す</a><a href="#voice">音声で入力する</a></div>
+<div class="content">
+<section id="guide"><b>GUIDE</b><h2>基本の使い方</h2>
+<p>バージョン2.0.0向けの手順です。お使いのバージョンによって表示や使える機能が異なります。</p>
+<div class="grid">
+<article><h3>メモを書く・保存する</h3><p>一覧右下の「＋」をタップして入力します。「保存」を押すか一覧に戻ると保存されます。編集するときは一覧でメモをタップします。</p></article>
+<article><h3>並べ替える・削除する</h3><p>メモの右端の三本線を押したまま上下に動かし、好きな位置で指を離します。メモを右にスワイプすると、ごみ箱に移ります。</p></article>
+<article><h3>写真を入れる</h3><p>本文の挿入位置をタップし、下の画像ボタンから写真を選びます。1件に10枚まで添付できます。写真をタップすると拡大でき、左右にスワイプして切り替えたり、画像だけを保存・共有したりできます。</p></article>
+<article id="voice"><h3>音声で入力する</h3><p>一覧のマイクを押すと新しいメモを作れます。編集中のマイクは本文への追加入力に使えます。初回はマイクの使用を許可し、文字起こしの結果を確認してください。</p></article>
+<article><h3>文字を飾る・チェックする</h3><p>文字を長押しして範囲を選び、下のボタンで太字、下線、取り消し線を付けます。チェックリストの四角はタップでオン・オフできます。</p></article>
+<article><h3>文字の大きさや背景を変える</h3><p>一覧右上の歯車から設定を開きます。文字の大きさや太さ、ダークモード、画像プレビューの表示を変更できます。</p></article>
+</div></section>
+<section id="transfer"><b>BACKUP</b><h2>機種変更で引き継ぐ</h2>
+<ol><li>旧端末の一覧右上の歯車から「データ管理」→「バックアップを作成」を選びます。</li>
+<li>Google ドライブなど、新端末から開ける場所に <code>.memo</code> ファイルを保存します。ドライブの場合は同期の完了を確認します。</li>
+<li>新端末で「データ管理」→「バックアップから復元」→「ファイルを選択」と進み、保存したファイルを開きます。</li>
+<li>新端末でメモと画像を確認するまで、旧端末のデータとバックアップを残しておきましょう。</li></ol>
+<aside>対象は一覧のメモと添付画像です。ごみ箱のメモは先に復元してください。バックアップファイルは暗号化されないため、他の人と共有していない場所に保存してください。</aside></section>
+<section id="faq"><b>FAQ</b><h2>よくある質問</h2>
+<details id="trash" open><summary>削除したメモを戻せますか？</summary><p>一覧右上の歯車から「ごみ箱」を開き、対象のメモをタップして「復元」を選びます。復元できるのは移動後30日間です。完全に削除したメモはごみ箱からは戻せません。削除前のバックアップがあれば、そこから復元できます。</p></details>
+<details><summary>復元すると今のメモは消えますか？</summary><p>現在のメモは残り、復元したメモが一覧の末尾に追加されます。本文が同じでも編集日時や装飾、画像が異なると別のメモとして追加されることがあります。</p></details>
+<details><summary>Google ドライブに自動で同期されますか？</summary><p>「バックアップを作成」で保存されるのは、その時点の内容です。新しく書いたメモを残すには、もう一度バックアップを作成してください。</p></details>
+<details><summary>マイクボタンが見つかりません</summary><p>一覧右上の歯車を押し、「音声入力」の「一覧に音声入力ボタンを表示」をオンにしてください。録音できない場合は端末の設定でメモ帳のマイク権限も確認してください。</p></details>
+<details><summary>更新で追加された機能が見当たりません</summary><p>バージョン2.0.0は順次配信しています。Google Play で「更新」が表示されたら更新してください。メモを保護するため、更新のためにアプリを削除しないでください。</p></details>
+</section>
+<section id="contact"><b>CONTACT</b><h2>お問い合わせ</h2>
+<p>不具合のご連絡には、端末名、Androidとアプリのバージョン、発生した操作をお書きください。メモ本文や写真、バックアップファイルは送らないでください。</p>
+<a class="primary" href="mailto:o.takumi.51@gmail.com">o.takumi.51@gmail.com　↗</a>
+<p>開発者　Takumi Oshima</p></section>
+<section><b>UPDATES</b><h2>更新履歴</h2><h3>2026年12月18日　バージョン2.0.0</h3>
+<p>画像添付、文字装飾、音声入力、ごみ箱、バックアップと復元、ダークモードを追加。Android 16に対応し、一覧の表示と並べ替えを改善しました。</p></section>
+</div></main>
+<footer><span>© Takumi Oshima</span><a href="https://takumi51.github.io/memo-privacy/">プライバシーポリシー</a><a href="#top">ページ上部へ ↑</a></footer>
+</body></html>
